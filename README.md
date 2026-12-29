@@ -1,82 +1,99 @@
-# Where should a premium café open in Delhi?
+# Case study: where should a premium café chain open its next five Delhi outlets?
 
-A café chain like Starbucks wants five new outlets in Delhi. I scored 1,293 built-up spots, checked the rent and picked five.
-
-**Main finding: skip the famous markets. For the rent to make sense, a ground-floor shop in Khan Market would have to sell nearly four times as much as an average Starbucks in India.**
+**Market entry and site selection · Retail and food · Delhi**
 
 > Practice project on public data. The café chain is made up. Not client work.
 
+## The answer
+
+**Skip the famous markets. Open in Lajpat Nagar first, then in four busy areas where rent may still make sense.**
+
+- **Famous markets cost too much.** For the rent to make sense, a ground-floor shop in Khan Market would have to sell nearly four times as much as an average Starbucks in India.
+- **Good areas are still open.** Three of the five picks have no premium chain within 800 m that I could find.
+- **Rent decides it.** Above about ₹450 per sq ft a month, walk away.
+
+## The business question
+
+A chain like Starbucks wants five new outlets in Delhi. It needs places with enough customers, room beside its rivals and rent the shop can pay. I broke that into three questions:
+
+1. Where is demand strongest?
+2. Where are rivals already crowded?
+3. Where can a shop afford the rent?
+
+## What I found
+
+### 1. Demand is strongest in South and Central Delhi
+
+I scored 1,293 built-up spots on area price level, restaurants, shops, offices and metro stations.
+
 ![Map of Delhi with the five picks](results/map.png)
 
-## The five picks
+The score can be trusted, within limits. On a scale where 0.5 is a coin toss and 1 is perfect, it got **0.85** at telling apart spots with and without a real Third Wave store. Counting restaurants alone got 0.82, so the gain is small. Population got 0.50, which means it tells you nothing.
 
-| | Place | Score | Premium cafés within 800 m | Why | What to check first |
-|---|---|---|---|---|---|
-| 1 | Lajpat Nagar (Central Market) | 91 | 2 | Best score in Delhi, and rent of about ₹310 per sq ft is affordable | Two rivals are already there |
-| 2 | Bhikaji Cama Place / Sarojini Nagar | 88 | 2 | Offices, a big market and two metro stations | Rent |
-| 3 | Rajendra Nagar / Rajendra Place | 87 | 0 | Lots of offices, no premium chain found | Rent, and whether students will pay premium prices |
-| 4 | GTB Nagar (Hudson Lane) | 84 | 0 | Next to Delhi University | 41 other cafés nearby, and a Starbucks about 900 m away |
-| 5 | Nirman Vihar / Preet Vihar | 78 | 0 | No premium chain found in this part of East Delhi | The weakest pick, see below |
+### 2. Famous markets fail on rent
 
-I found published rent only for Lajpat Nagar. For the other four, **don't pay more than about ₹450 per sq ft a month**.
-
-## Where not to open
-
-| Market | Rent per sq ft a month | Bills a day needed* | Against an average Starbucks |
-|---|---|---|---|
-| Khan Market | ₹1,750 | 729 | 3.8x |
-| Connaught Place | ₹1,275 | 531 | 2.8x |
-| South Extension | ₹875 | 365 | 1.9x |
+| Market | Rent per sq ft a month | Bills a day needed* | Against an average Starbucks | Verdict |
+|---|---|---|---|---|
+| Khan Market | ₹1,750 | 729 | 3.8x | Avoid |
+| Connaught Place | ₹1,275 | 531 | 2.8x | Avoid |
+| South Extension | ₹875 | 365 | 1.9x | Avoid |
+| Kamla Nagar, Greater Kailash I | ₹500 | 208 | 1.1x | Only with a smaller shop |
+| Karol Bagh | ₹420 | 175 | 0.9x | Affordable |
+| Lajpat Nagar | ₹310 | 129 | 0.7x | Affordable |
 
 \* To keep rent at 20% of sales, with a 1,000 sq ft shop and a ₹400 average bill. An average Starbucks would make about 190.
 
-Kamla Nagar and Greater Kailash I, at about ₹500, are just over the line. A smaller shop could work there.
+Chains do open in the costly markets, but often upstairs, where rent is usually lower. Third Wave's own addresses put its Khan Market and Greater Kailash I stores on the first floor and both its Connaught Place stores on the mezzanine.
 
-Chains do open in these markets, but often upstairs, where rent is usually lower. Third Wave's own addresses put its Khan Market and Greater Kailash I stores on the first floor and both its Connaught Place stores on the mezzanine.
+### 3. Five areas pass
+
+| | Place | Score | Premium cafés within 800 m | Still picked when I change the rules |
+|---|---|---|---|---|
+| 1 | Lajpat Nagar (Central Market) | 91 | 2 | 68% |
+| 2 | Bhikaji Cama Place / Sarojini Nagar | 88 | 2 | 69% |
+| 3 | Rajendra Nagar / Rajendra Place | 87 | 0 | 100% |
+| 4 | GTB Nagar (Hudson Lane) | 84 | 0 | 97% |
+| 5 | Nirman Vihar / Preet Vihar | 78 | 0 | 31% |
+
+The last column comes from changing the weights and rules at random 1,000 times.
+
+## The options
+
+| Option | For | Against |
+|---|---|---|
+| Open in famous markets | Well-known addresses | Needs two to four times the sales of an average Starbucks |
+| Open only where there is no rival | Less competition | Leaves out Lajpat Nagar, the highest-scoring area |
+| **Mix of both, with a rent limit (my pick)** | Strong demand at a rent the shop can pay | Rent still has to be checked in four of the five areas |
+
+## What I recommend
+
+| Step | Where | Go ahead if |
+|---|---|---|
+| Open first | Lajpat Nagar | A shop is available near the published ₹310 per sq ft |
+| Open next | Rajendra Nagar, GTB Nagar | Rent is under ₹450, and people there will pay premium prices |
+| Then | Bhikaji Cama Place / Sarojini Nagar | Rent is under ₹450 |
+| Decide last | Nirman Vihar / Preet Vihar | The first shops do well, as this is the weakest pick |
+
+**Before signing anything:** count people at each place on a weekday and a weekend, get real rent quotes, and check rivals on foot.
+
+## Risks
+
+| Risk | What it could change | How to check |
+|---|---|---|
+| No footfall data. I couldn't find free passenger numbers for each metro station | A busy-looking area could be quiet | Count people on the street |
+| West Delhi is thinly mapped, so it scores too low | Rajouri Garden and Punjabi Bagh have affordable rent and may deserve a place | Study West Delhi separately |
+| Some rivals may be missing. Starbucks and Costa stores come from the open map only | An "empty" area may not be empty | Search Google Maps and visit |
+| Shop size and average bill are my guesses | The ₹450 limit moves with shop size: ₹570 for 800 sq ft, ₹380 for 1,200 | Change them in the Excel file |
+| Students near GTB Nagar and Rajendra Nagar may not pay premium prices | Two picks could fail | Ask customers there |
+| Rents are asking prices, and the 15-20% rent share is from a 2019 article | The limit could be off | Get current quotes |
+
+The test also shows where chains open, not whether those stores make money. And I had seen how each measure lined up with cafés on the map before setting the weights, so the test is not fully blind.
 
 ## How I did it
 
-1. **Score.** For each spot I counted what is within 800 m, about a 10-minute walk. The score is 30% area price level, 25% restaurants, 20% shops, 15% offices and hotels, 10% metro. I chose these weights myself.
-2. **Rent.** Starbucks India sold about ₹1,367 crore across roughly 500 stores, or ₹23 lakh a month per store. If 20% of that goes on rent, a 1,000 sq ft shop can pay about ₹450 per sq ft.
+1. **Score.** I counted what is within 800 m of each spot, about a 10-minute walk. The score is 30% area price level, 25% restaurants, 20% shops, 15% offices and hotels, 10% metro. I chose the weights myself. Existing cafés are not in the score, so they can test it.
+2. **Rent.** Starbucks India sold about ₹1,367 crore across roughly 500 stores, or ₹23 lakh a month per store. If 20% goes on rent, a 1,000 sq ft shop can pay about ₹450 per sq ft.
 3. **Pick.** Top 20% of scores, no more than two premium cafés nearby, rent affordable where known, and at least 3 km apart.
-
-## Does the score work?
-
-I compared it with Third Wave's 29 real stores. Existing cafés are not part of the score, so this is a fair question to ask it.
-
-| Method | Result (0.5 is a coin toss, 1 is perfect) |
-|---|---|
-| **My score** | **0.85** |
-| Restaurants only | 0.82 |
-| Counting everything on the map | 0.77 |
-| Area price level only | 0.73 |
-| People living there | 0.50 |
-
-So it works, but it is only a little better than counting restaurants. Population tells you nothing.
-
-19 of the 29 stores sit in the top 20% of spots. Five sit in the bottom third, four of them in West Delhi, where few shops and restaurants are on the open map.
-
-I also changed the weights and rules at random 1,000 times:
-
-| Pick | Chosen again |
-|---|---|
-| Rajendra Nagar | 100% |
-| GTB Nagar | 97% |
-| Bhikaji Cama Place | 69% |
-| Lajpat Nagar | 68% |
-| Nirman Vihar | 31% |
-
-## What this can't tell you
-
-- **No footfall.** I couldn't find free passenger numbers for each metro station, and I had no street counts.
-- **West Delhi is scored too low** because it is thinly mapped. Rajouri Garden and Punjabi Bagh have affordable rent and deserve their own look.
-- **Some cafés may be missing.** Starbucks and Costa stores come from the open map only.
-- **Two numbers are my guesses:** a 1,000 sq ft shop and a ₹400 average bill. You can change both in the Excel file.
-- **Rents are asking prices** for ground-floor shops. The 15-20% rent share is from a 2019 article.
-- The test shows where chains open, not whether those stores make money.
-- I had looked at how each measure lined up with cafés on the map before setting the weights. Some of those are also on Third Wave's list, so the test is not fully blind.
-
-**Next step:** visit the five places, count people on a weekday and a weekend, and get real rent quotes.
 
 ## Files
 
