@@ -12,6 +12,18 @@
 - **Good areas are still open.** Three of the five picks have no premium chain within 800 m that I could find.
 - **Rent decides it.** Above about ₹450 per sq ft a month, walk away.
 
+## The Power BI report
+
+Three pages: the answer, a comparison of 13 places, and a rent check with sliders.
+
+![Report page 1: the five places I would open, with a map](powerbi/page-1-the-answer.jpg)
+
+Move the sliders for rent, shop size and sales, and page 3 says if the shop can pay the rent. It checks rent only, not profit.
+
+![Report page 3: sliders for rent, shop size and sales](powerbi/page-3-what-if.jpg)
+
+[See page 2](powerbi/page-2-compare-areas.jpg) or [download the report](https://github.com/Chaitanya040702/delhi-cafe-locations/raw/main/powerbi/delhi_cafe.pbix). It opens in Power BI Desktop, which is free.
+
 ## The business question
 
 A chain like Starbucks wants five new outlets in Delhi. It needs places with enough customers, room beside its rivals and rent the shop can pay. I broke that into three questions:
@@ -97,6 +109,7 @@ The test also shows where chains open, not whether those stores make money. And 
 
 ## Files
 
+- [`powerbi/delhi_cafe.pbix`](powerbi/delhi_cafe.pbix): the Power BI report
 - [`results/cafe_sites.xlsx`](results/cafe_sites.xlsx): the picks, the rent calculator and every scored spot
 - [`sql/score_areas.sql`](sql/score_areas.sql): the scoring
 - [`find_sites.py`](find_sites.py): testing, rent maths and picking
@@ -108,6 +121,7 @@ The test also shows where chains open, not whether those stores make money. And 
 pip install -r requirements.txt
 python find_sites.py
 python make_outputs.py
+python powerbi/make_powerbi_data.py
 pytest
 ```
 
